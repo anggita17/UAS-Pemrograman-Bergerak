@@ -1,0 +1,10 @@
+<resources>
+    <color name="blue_100">#E3F2FD</color>
+    <color name="blue_200">#BBDEFB</color>
+    <color name="blue_300">#90CAF9</color>
+    <color name="blue_400">#64B5F6</color>
+    <color name="blue_600">#1E88E5</color>
+    <color name="blue_700">#1976D2</color>
+    <color name="blue_800">#1565C0</color>
+    <color name="blue_900">#0D47A1</color>
+</resources>
